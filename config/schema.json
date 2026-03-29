@@ -1,0 +1,15 @@
+{
+  "required_columns": [
+    "invoice_id",
+    "date",
+    "customer_name",
+    "customer_email",
+    "item_code",
+    "item_description",
+    "quantity",
+    "unit_price",
+    "total_amount",
+    "payment_status",
+    "notes"
+  ]
+}

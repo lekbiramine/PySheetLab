@@ -1,0 +1,42 @@
+invoice_id:
+  type: string
+  allow_null: false
+date:
+  type: datetime
+  allow_null: false
+  allow_future: false
+customer_name:
+  type: string
+  allow_null: false
+customer_email:
+  type: string
+  allow_null: false
+item_code:
+  type: string
+  allow_null: false
+item_description:
+  type: string
+  allow_null: false
+quantity:
+  type: numeric
+  allow_null: false
+  min: 0.0
+unit_price:
+  type: numeric
+  allow_null: false
+  min: 0.0
+total_amount:
+  type: numeric
+  allow_null: false
+  min: 0.0
+payment_status:
+  type: categorical
+  allow_null: false
+  allowed_values:
+  - Paid
+  - Pending
+  aliases:
+    pndg: Pending
+notes:
+  type: string
+  allow_null: true
