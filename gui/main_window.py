@@ -31,12 +31,12 @@ from gui.schema_builder_dialog import SchemaBuilderDialog
 class MainWindow(QMainWindow):
     def __init__(self) -> None:
         super().__init__()
-        self.setWindowTitle("Excel Cleaning Pipeline")
+        self.setWindowTitle("PySheetLab")
         self.setMinimumSize(900, 650)
 
         # Use user-provided icon for taskbar/window branding.
         # Note: absolute path; if you move the file, update this value.
-        icon_path = r"C:\Users\lekbi\Downloads\Images\pysheetlab.ico"
+        icon_path = "pysheetlab.ico"
         icon_file = Path(icon_path)
         if icon_file.exists():
             icon = QIcon(str(icon_file))
